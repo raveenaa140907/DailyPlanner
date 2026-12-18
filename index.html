@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Planner 🌷</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div>
+            <p class="welcome">A LITTLE PROGRESS EVERY DAY ✨</p>
+            <h1>My Daily Planner 🌷</h1>
+            <p class="subtitle">Plan your day, one step at a time.</p>
+        </div>
+
+        <div class="date-box">
+            <label for="selectedDate">Choose date</label>
+            <input type="date" id="selectedDate">
+        </div>
+    </header>
+
+    <section class="summary">
+        <div class="card">
+            <span>📝</span>
+            <h2 id="totalTasks">0</h2>
+            <p>Total Tasks</p>
+        </div>
+
+        <div class="card">
+            <span>✅</span>
+            <h2 id="completedTasks">0</h2>
+            <p>Completed</p>
+        </div>
+
+        <div class="card">
+            <span>🌸</span>
+            <h2 id="progress">0%</h2>
+            <p>Progress</p>
+        </div>
+    </section>
+
+    <section class="progress-section">
+        <div class="progress-heading">
+            <h3>Daily Progress 🌷</h3>
+            <span id="progressText">0% completed</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progressBar"></div>
+        </div>
+    </section>
+
+    <section class="planner">
+
+        <div class="task-section">
+            <h2>Today's Tasks 🌼</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do?"
+                    required
+                >
+
+                <input type="time" id="taskTime">
+
+                <select id="priority">
+                    <option value="Low">Low</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <button type="submit">+ Add Task</button>
+            </form>
+
+            <div id="taskList"></div>
+        </div>
+
+        <div class="notes-section">
+            <h2>My Notes 🦋</h2>
+
+            <textarea
+                id="notes"
+                placeholder="Write your thoughts here..."
+            ></textarea>
+
+            <p class="note-info">Your notes are saved automatically.</p>
+        </div>
+
+    </section>
+
+    <section class="schedule-section">
+        <h2>My Daily Schedule ⏰</h2>
+        <p class="schedule-subtitle">
+            Your tasks arranged according to time.
+        </p>
+
+        <div id="scheduleList"></div>
+    </section>
+
+    <footer>
+        Made with ♡ | Your little productivity space
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
